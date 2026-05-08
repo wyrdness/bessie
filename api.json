@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/bessie",
     "maintainers": [
       {
@@ -16,82 +16,211 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "bessie",
-    "name": "Bessie - The Lake Erie Monster",
-    "aliases": [],
-    "category": "CRYPTID",
-    "subcategory": "Unknown",
-    "tags": [
-      "folklore",
-      "mythology"
+    "name": "Bessie",
+    "aliases": [
+      { "name": "South Bay Bessie", "region": "Lake Erie south shore (Ohio)" },
+      { "name": "Lake Erie Monster", "region": "Lake Erie (United States and Canada)" }
     ],
-    "status": "documented",
+    "category": "CRYPTID",
+    "subcategory": "Lake monster (Great Lakes)",
+    "tags": [
+      "lake-monster",
+      "great-lakes",
+      "north-america",
+      "ohio",
+      "freshwater",
+      "serpentine"
+    ],
+    "status": "unverified",
     "description": {
-      "summary": "Unlike its more famous cousins—Nessie of Loch Ness or Champ of Lake Champlain—Bessie inhabits a shallow, heavily trafficked, and well-studied body of water.",
-      "full": "Unlike its more famous cousins—Nessie of Loch Ness or Champ of Lake Champlain—Bessie inhabits a shallow, heavily trafficked, and well-studied body of water. Lake Erie is the shallowest of the Great Lakes (average depth only 62 feet) and borders major metropolitan areas, making the persistence of a large unknown animal seem unlikely to scientists. Yet sightings continue, with witnesses describing a dark, snake-like creature with a horse-like or dog-like head, sometimes with prominent eyes, creating a significant wake as it moves through the water. The creature gained particular attention in the 1980s and 1990s when a $100,000+ reward was offered for its capture (unharmed), though the reward went unclaimed. Bessie remains one of America's most reported freshwater cryptids, blending Native American legends, 19th-century maritime lore, and modern eyewitness accounts into an enduring mystery."
+      "summary": "A serpentine lake-monster cryptid reported in Lake Erie since the late 18th century, most often described as a 9–12 m grey snake-like creature. Reports cluster along the south shore of the lake, earning the nickname 'South Bay Bessie'.",
+      "full": "Bessie, also known as the Lake Erie Monster or South Bay Bessie, is a cryptid reported in Lake Erie, the southernmost and shallowest of the Laurentian Great Lakes, shared by the United States (Ohio, Michigan, Pennsylvania, New York) and the Canadian province of Ontario. Reports describe a long, snake-like creature, typically 9–12 metres (30–40 ft) long with a grey or coppery body, sometimes with a dog-shaped head. Sightings have been recorded since 1793; clusters of accounts come from the schooner crews of the early 19th century, late-19th-century lake traffic, and a flurry of modern sightings in the 1980s and 1990s along the Ohio islands. Lake Erie is the most studied and most heavily trafficked of the Great Lakes, which makes the persistence of the legend notable; sceptics attribute reports to misidentified sturgeon, large fish, surface waves, and seasonal weather phenomena."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Modern nickname 'Bessie', popularised by Ohio-area journalism in the late 20th century, echoes 'Nessie' for the Loch Ness Monster.",
+      "meaning": "Bessie / South Bay Bessie — affectionate diminutive used in Ohio newspapers and local tourism.",
+      "first_use": "Late 20th century in popular use; the older descriptor 'Lake Erie sea serpent' dates to 19th-century newspapers."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "CRYPTID",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Aquatic cryptid",
+      "subtype": "Lake monster",
+      "variant": "Great Lakes serpentine"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "champ", "name": "Champ", "relationship": "similar", "description": "Lake Champlain monster (Vermont/New York/Quebec)" },
+      { "id": "ogopogo", "name": "Ogopogo", "relationship": "similar", "description": "Okanagan Lake monster (British Columbia)" },
+      { "id": "loch-ness-monster", "name": "Loch Ness Monster", "relationship": "similar", "description": "Loch Ness monster (Scotland) — the canonical lake-monster cryptid" },
+      { "id": "caddy", "name": "Cadborosaurus", "relationship": "similar", "description": "Pacific Northwest sea serpent" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 9.0, "max": 12.0, "unit": "meters", "confidence": "low" },
+      "coloration": ["grey", "dark / blackish", "copper-coloured (1817 reports)"],
+      "features": [
+        { "feature": "Serpentine body", "description": "Long, snake-like body roughly 9–12 m (30–40 ft) and at least 30 cm (1 ft) in diameter, per 19th- and 20th-century reports", "frequency": "common" },
+        { "feature": "Dog-shaped head", "description": "Reported in the 1896 Crystal Beach sighting and several later accounts", "frequency": "occasional" },
+        { "feature": "Fins or paddles", "description": "Some 19th-century accounts (notably the 1817 Toledo beach report) describe arm-like appendages or large fins", "frequency": "occasional" },
+        { "feature": "Silvery scales", "description": "1817 Dusseau-brothers beach account describes detached silvery scales the size of silver dollars", "frequency": "rare" }
+      ],
+      "morphology": "Long-bodied, surface-running serpentine form consistent across most accounts; dog-headed and finned variants in a minority of 19th-century reports."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Surface roiling / wake production", "description": "Witnesses describe Bessie producing a churned wake and disturbed water inconsistent with normal boat traffic", "frequency": "common", "evidence_level": "reported" },
+      { "ability": "Apparent imperviousness to gunfire", "description": "An 1817 schooner crew reportedly fired muskets at the creature without effect", "frequency": "rare", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "diurnal",
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": ["Lake Erie open water", "Ohio south shore (Sandusky Bay, Lake Erie Islands)", "Crystal Beach / Fort Erie (Canadian shore)"],
+      "patterns": [
+        "Reports cluster on the shallow Ohio south shore (hence 'South Bay Bessie')",
+        "Most sightings are in summer or early autumn",
+        "Surface sightings of brief duration; the creature submerges within seconds to minutes"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Reports come from across Lake Erie, with the densest cluster on the southern shore in Ohio (Sandusky Bay, Kelleys Island, Put-in-Bay, the Lake Erie Islands) and the Ontario shore near Fort Erie.",
+      "continents": ["North America"],
+      "countries": ["United States", "Canada"],
+      "regions": [
+        "Lake Erie",
+        "Sandusky Bay",
+        "Lake Erie Islands (Ohio)",
+        "Crystal Beach / Fort Erie (Ontario)",
+        "Buffalo–Toledo shipping lane"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Sandusky Bay / Lake Erie Islands",
+        "location": {
+          "description": "Shallow southern bay of Lake Erie around Sandusky and the Bass Islands",
+          "country": "United States",
+          "region": "Ohio",
+          "coordinates": { "latitude": 41.55, "longitude": -82.80 }
+        },
+        "peak_period": "1793–present",
+        "notes": "Source of the earliest reported sighting (1793) and most modern Ohio sightings"
+      },
+      {
+        "name": "Crystal Beach / Fort Erie",
+        "location": {
+          "description": "Eastern Lake Erie shore near Fort Erie, Ontario",
+          "country": "Canada",
+          "region": "Ontario",
+          "coordinates": { "latitude": 42.87, "longitude": -78.93 }
+        },
+        "peak_period": "1896",
+        "notes": "Site of the well-known 5 May 1896 four-witness daylight sighting"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1793",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Reported encounter by the captain of a sloop near Sandusky"
+      },
+      "peak_activity_periods": [
+        { "period": "1817", "description": "Cluster of three reported schooner-crew sightings along Lake Erie" },
+        { "period": "1980s–1990s", "description": "Modern resurgence of Ohio sightings, especially around the Lake Erie Islands" }
+      ],
+      "seasonal_patterns": "Most reports occur in summer and early autumn when boat traffic and shoreline activity peak."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "No widely-documented Indigenous tradition is securely tied to the modern Bessie legend; the cryptid is essentially a 19th-century newspaper-era and 20th-century tourism phenomenon.",
+      "earliest_accounts": "An encounter near Sandusky in 1793 by the captain of a sloop is the earliest commonly cited written account.",
+      "folklore_connections": "Connected to the broader North American lake-monster tradition (Champ, Ogopogo, Memphré) and ultimately to the Loch Ness Monster as the genre's prototype."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1793", "event": "Captain of a sloop reportedly encounters a creature 'more than a rod' (~16.5 ft) long while duck-hunting near Sandusky, Ohio", "significance": "Earliest commonly cited Bessie sighting", "source": "Wikipedia, Bessie (lake monster); regional Ohio histories" },
+      { "date": "1817-07", "event": "Schooner crew sights a 30–40 ft dark serpent in Lake Erie", "significance": "Earliest sighting in the 19th-century cluster", "source": "Wikipedia, Bessie (lake monster)" },
+      { "date": "1817", "event": "Two French brothers named Dusseau report a 20–30 ft creature on the beach near Toledo, with 'silver scales the size of silver dollars'", "significance": "Most colourful 1817 report; sometimes cited as a hoax", "source": "Wikipedia, Bessie (lake monster)" },
+      { "date": "1892-07", "event": "Buffalo-to-Toledo crew reports a 'huge sea serpent' ~50 ft long with large fins", "significance": "Late-19th-century revival of the legend", "source": "Wikipedia, Bessie (lake monster)" },
+      { "date": "1896-05-05", "event": "Four witnesses at Crystal Beach (Fort Erie, Ontario) watch a 30 ft creature with a dog-shaped head and pointed tail for ~45 minutes", "significance": "Most-cited multiple-witness daylight account", "source": "Wikipedia, Bessie (lake monster)" },
+      { "date": "1969", "event": "Reported sighting documented in Lake Erie literature", "significance": "Reignites the legend in the late 20th century", "source": "Wikipedia, Bessie (lake monster)" },
+      { "date": "1990", "event": "Lake Erie Islands sightings prompt the 'South Bay Bessie' naming in Ohio newspapers", "significance": "Tourism re-branding", "source": "Cleveland Magazine and regional reporting" },
+      { "date": "1993", "event": "Cluster of Lake Erie Islands sightings widely reported", "significance": "Anchors the modern era of Bessie reports", "source": "Wikipedia, Bessie (lake monster)" }
+    ],
+    "modern_era": "Bessie remains a strong tourism brand for the Ohio Lake Erie shore, including the Cleveland Monsters AHL hockey team (named in 2007). Reports continue at a low baseline rate; mainstream lake biologists most often attribute sightings to the lake sturgeon (Acipenser fulvescens), which can grow to over 2 m (7 ft) in Lake Erie."
   },
+
   "sightings": {
     "statistics": {
-      "total_documented": 0,
-      "verified": 0,
-      "disputed": 0,
-      "debunked": 0
+      "date_range": { "earliest": "1793", "latest": "1990s" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "bessie-sighting-1793-sandusky",
+        "name": "1793 Sandusky sloop sighting",
+        "date": { "value": "1793-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Lake Erie near Sandusky, Ohio",
+          "country": "United States",
+          "region": "Ohio",
+          "locality": "Sandusky Bay",
+          "coordinates": { "latitude": 41.45, "longitude": -82.71, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Captain of a sloop"], "credibility_factors": ["Single-witness 18th-century account"] },
+        "description": "The captain of a sloop sailing on Lake Erie near Sandusky reportedly encountered a creature 'more than a rod' (~16½ ft) long while duck-hunting. The account is widely cited as the earliest written Bessie sighting but is not anchored to a contemporary newspaper that has been independently verified.",
+        "credibility": { "rating": "low", "factors": ["Single witness", "Late and ambiguous documentation"], "notes": "Foundational by tradition rather than by evidence." },
+        "sources": ["Wikipedia, Bessie (lake monster)"],
+        "featured": true
+      },
+      {
+        "id": "bessie-sighting-1817-toledo",
+        "name": "Dusseau brothers beach encounter",
+        "date": { "value": "1817-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Lake Erie beach near Toledo, Ohio",
+          "country": "United States",
+          "region": "Ohio",
+          "locality": "near Toledo",
+          "coordinates": { "latitude": 41.65, "longitude": -83.55, "precision": "approximate" }
+        },
+        "witnesses": { "count": 2, "types": ["Two French brothers (Dusseau)"], "credibility_factors": ["Two named witnesses (per regional histories)"] },
+        "description": "The Dusseau brothers reportedly encountered a 20–30 ft creature on the beach 'shaped like a large sturgeon, except that it had arms', with silvery scales 'about the size of silver dollars' that remained on the beach after the creature vanished.",
+        "credibility": { "rating": "low", "factors": ["19th-century newspaper-era account", "Frequently cited but lightly documented"], "notes": "Most colourful 1817 account; treated as folklore by most analysts." },
+        "sources": ["Wikipedia, Bessie (lake monster)"],
+        "featured": true
+      },
+      {
+        "id": "bessie-sighting-1896-crystal-beach",
+        "name": "Crystal Beach (Fort Erie) sighting",
+        "date": { "value": "1896-05-05", "precision": "exact" },
+        "location": {
+          "description": "Crystal Beach near Fort Erie, Ontario",
+          "country": "Canada",
+          "region": "Ontario",
+          "locality": "Fort Erie",
+          "coordinates": { "latitude": 42.87, "longitude": -78.93, "precision": "approximate" }
+        },
+        "witnesses": { "count": 4, "types": ["Beach witnesses"], "credibility_factors": ["Four witnesses", "Long observation window (~45 minutes)"] },
+        "description": "Four witnesses at Crystal Beach near Fort Erie watched what they described as a 30-ft creature with a dog-shaped head and a pointed tail churning the water for approximately 45 minutes.",
+        "conditions": { "time_of_day": "Daytime", "duration": "~45 minutes" },
+        "credibility": { "rating": "medium", "factors": ["Multiple witnesses", "Daylight observation"], "notes": "Most often cited multiple-witness Bessie sighting." },
+        "sources": ["Wikipedia, Bessie (lake monster)"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
@@ -99,28 +228,76 @@
     "audio": [],
     "trace": []
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Surviving prehistoric reptile",
+        "description": "Bessie is sometimes proposed (in the broader Great Lakes monster genre) as a surviving plesiosaur or marine reptile lineage. There is no fossil or biogeographic basis for this in Lake Erie, which is a young post-glacial lake.",
+        "proponents": ["Popular cryptid literature"],
+        "evidence_cited": ["Serpentine descriptions consistent with the genre"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Misidentified lake sturgeon",
+        "description": "Lake sturgeon (Acipenser fulvescens) historically reached more than 2 m in Lake Erie and have a long, low-finned, scaled silhouette consistent with surface sightings.",
+        "proponents": ["Ohio Sea Grant", "Mainstream limnologists"],
+        "evidence_cited": ["Documented historic Lake Erie sturgeon catches", "Fit between sturgeon morphology and the Dusseau brothers' 'sturgeon with arms'"]
+      },
+      {
+        "name": "Wave trains, log mats, and migrating fish schools",
+        "description": "Lake Erie's shallow basin produces standing waves and surface boils that can resemble a long-bodied creature; surface-feeding fish schools can produce long disturbances.",
+        "proponents": ["Great Lakes oceanographers"],
+        "evidence_cited": ["Documented Lake Erie standing-wave (seiche) phenomena"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "19th-century newspaper folklore",
+        "description": "Most pre-1900 reports are anchored only in regional newspapers in an era of routine sea-serpent reporting, and many cannot be traced to original primary sources.",
+        "proponents": ["Cryptid sceptics"],
+        "evidence_cited": ["Lack of corroborating contemporary primary documents", "Convergence with the international 19th-century 'sea-serpent' press fashion"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Great Lakes lake-monster tradition (cf. Mishipeshu in Anishinaabe tradition, distinct from Bessie)"
+      ],
+      "stories": [
+        "1793 Sandusky sloop encounter",
+        "1817 Dusseau brothers beach account",
+        "1896 Crystal Beach four-witness sighting"
+      ],
+      "beliefs": "Modern belief in Bessie is primarily framed as a fond regional legend rather than a deeply held supernatural tradition."
     },
     "popular_culture": {
       "literature": [],
-      "film_tv": [],
+      "film_tv": [
+        "Mysteries at the Museum (Travel Channel) — Bessie segment"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Cleveland Monsters (AHL hockey team, named in 2007)",
+        "Lake Erie south-shore tourism in Ohio (signage, festivals, gift shops)"
+      ]
     }
   },
+
   "research": {
     "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "organizations": [
+      { "name": "Ohio Sea Grant", "url": "https://ohioseagrant.osu.edu", "focus": "Lake Erie ecology, including reference data for lake sturgeon" }
+    ],
+    "ongoing_studies": "There is no active scientific research into Bessie as a cryptid; ongoing Lake Erie biological research (sturgeon recovery, walleye and perch population work) provides comparative context."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-bessie", "type": "website", "title": "Bessie (lake monster)", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Bessie_(lake_monster)", "accessed": "2026-05-07" },
+    { "id": "cleveland-magazine-bessie", "type": "article", "title": "CLE Myths: Lake Erie Monster", "publication": "Cleveland Magazine", "url": "https://clevelandmagazine.com/articles/cle-myths-lake-erie-monster/", "accessed": "2026-05-07" }
+  ]
 }
